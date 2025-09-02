@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dreamscape",
+    "title": "Dreamscape",
+    "artist": "Nova Blue",
+    "cover": "/src/assets/logo.svg",
+    "tag": "Lo-Fi",
+    "tracks": [
+      {
+        "id": "d1",
+        "title": "Soft Lights",
+        "duration": 192
+      },
+      {
+        "id": "d2",
+        "title": "Night Drive",
+        "duration": 215
+      },
+      {
+        "id": "d3",
+        "title": "Cloud Steps",
+        "duration": 178
+      }
+    ]
+  },
+  {
+    "id": "sunset-vibes",
+    "title": "Sunset Vibes",
+    "artist": "Alba Cruz",
+    "cover": "/src/assets/logo.svg",
+    "tag": "Chill",
+    "tracks": [
+      {
+        "id": "s1",
+        "title": "Golden Hour",
+        "duration": 203
+      },
+      {
+        "id": "s2",
+        "title": "Sea Breeze",
+        "duration": 185
+      },
+      {
+        "id": "s3",
+        "title": "Last Light",
+        "duration": 199
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19c37d"/><stop offset="100%" stop-color="#7dfac0"/>
+    </linearGradient>
+  </defs>
+  <rect rx="26" width="120" height="120" fill="#0f0f12"/>
+  <g transform="translate(20,18)">
+    <circle cx="40" cy="42" r="36" fill="url(#g)" opacity=".12"/>
+    <path d="M22 64c14-10 28-10 42 0" stroke="url(#g)" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M22 48c10-8 32-8 42 0" stroke="url(#g)" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>
+    <path d="M22 32c8-6 34-6 42 0" stroke="url(#g)" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"/>
+    <circle cx="8" cy="74" r="6" fill="url(#g)"/>
+    <text x="52" y="82" font-size="20" fill="#19c37d" font-weight="700">KM</text>
+  </g>
+</svg>
