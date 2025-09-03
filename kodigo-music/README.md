@@ -23,11 +23,6 @@ Abre el enlace que te muestra Vite (por defecto http://localhost:5173).
 3. Framework: **Vite** | Build command: `npm run build` | Output: `dist/`.
 4. Deploy. Obtendrás un dominio público.
 
-## Deploy (Netlify)
-1. En https://app.netlify.com -> Add New Site -> Import from Git.
-2. Build: `npm run build` | Publish directory: `dist`.
-3. Netlify creará un dominio *.netlify.app.
-
 ## Deploy (GitHub Pages)
 1. `npm run build`
 2. Sube la carpeta `dist/` a **gh-pages** o usa la acción de GitHub Pages.
